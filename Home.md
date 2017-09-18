@@ -1,7 +1,5 @@
                  
-## For QMCaspian manual, please visit:
-                
-                              [web site](https://qmcaspian.github.io/qmcaspian/index.html)
+## For QMCaspian manual, please visit: (https://qmcaspian.github.io/qmcaspian/index.html)
 
 
 
